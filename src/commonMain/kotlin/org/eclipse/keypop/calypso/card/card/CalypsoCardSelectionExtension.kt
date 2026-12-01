@@ -32,6 +32,24 @@ public interface CalypsoCardSelectionExtension : IsoCardSelectionExtension {
   public fun acceptInvalidatedCard(): CalypsoCardSelectionExtension
 
   /**
+   * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Select File By
+   * LID](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardSelectionExtension_prepareSelectFileByLid)
+   *
+   * @since 3.0.0
+   */
+  public fun prepareSelectFileByLid(lid: Short): CalypsoCardSelectionExtension
+
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Select File By
+   * Control](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardSelectionExtension_prepareSelectFileByControl)
+   *
+   * @since 3.0.0
+   */
+  public fun prepareSelectFileByControl(
+      selectFileControl: SelectFileControl
+  ): CalypsoCardSelectionExtension
+
+  /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Get
    * Data](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardSelectionExtension_prepareGetData)
    *
@@ -40,14 +58,12 @@ public interface CalypsoCardSelectionExtension : IsoCardSelectionExtension {
   public fun prepareGetData(tag: GetDataTag): CalypsoCardSelectionExtension
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Pre Open Secure
-   * Session](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardSelectionExtension_preparePreOpenSecureSession)
+   * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Read
+   * Record](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardSelectionExtension_prepareReadRecord)
    *
    * @since 3.0.0
    */
-  public fun preparePreOpenSecureSession(
-      writeAccessLevel: WriteAccessLevel
-  ): CalypsoCardSelectionExtension
+  public fun prepareReadRecord(sfi: Byte, recordNumber: Int): CalypsoCardSelectionExtension
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Read
@@ -70,28 +86,12 @@ public interface CalypsoCardSelectionExtension : IsoCardSelectionExtension {
   public fun prepareReadCounter(sfi: Byte, nbCountersToRead: Int): CalypsoCardSelectionExtension
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Read
-   * Record](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardSelectionExtension_prepareReadRecord)
+   * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Pre Open Secure
+   * Session](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardSelectionExtension_preparePreOpenSecureSession)
    *
    * @since 3.0.0
    */
-  public fun prepareReadRecord(sfi: Byte, recordNumber: Int): CalypsoCardSelectionExtension
-
-  /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Select File By
-   * Control](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardSelectionExtension_prepareSelectFileByControl)
-   *
-   * @since 3.0.0
-   */
-  public fun prepareSelectFileByControl(
-      selectFileControl: SelectFileControl
+  public fun preparePreOpenSecureSession(
+      writeAccessLevel: WriteAccessLevel
   ): CalypsoCardSelectionExtension
-
-  /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Select File By
-   * LID](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardSelectionExtension_prepareSelectFileByLid)
-   *
-   * @since 3.0.0
-   */
-  public fun prepareSelectFileByLid(lid: Short): CalypsoCardSelectionExtension
 }

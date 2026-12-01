@@ -19,6 +19,14 @@ package org.eclipse.keypop.calypso.card.transaction
  */
 public interface SecuritySettings<T : SecuritySettings<T>> {
   /**
+   * [Normative definition -- Terminal Calypso Card API 3.0, Authorize Revoked
+   * Card](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_SecuritySettings_authorizeRevokedCard)
+   *
+   * @since 3.0.0
+   */
+  public fun authorizeRevokedCard(): T
+
+  /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Authorize Expired HCE
    * Token](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_SecuritySettings_authorizeExpiredHceToken)
    *
@@ -41,12 +49,4 @@ public interface SecuritySettings<T : SecuritySettings<T>> {
    * @since 3.0.0
    */
   public fun authorizeRecordNotFoundError(): T
-
-  /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Authorize Revoked
-   * Card](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_SecuritySettings_authorizeRevokedCard)
-   *
-   * @since 3.0.0
-   */
-  public fun authorizeRevokedCard(): T
 }

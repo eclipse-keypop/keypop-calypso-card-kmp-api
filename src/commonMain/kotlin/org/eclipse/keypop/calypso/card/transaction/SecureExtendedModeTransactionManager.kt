@@ -20,6 +20,14 @@ package org.eclipse.keypop.calypso.card.transaction
 public interface SecureExtendedModeTransactionManager :
     SecureSymmetricCryptoTransactionManager<SecureExtendedModeTransactionManager> {
   /**
+   * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Early Mutual
+   * Authentication](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_SecureExtendedModeTransactionManager_prepareEarlyMutualAuthentication)
+   *
+   * @since 3.0.0
+   */
+  public fun prepareEarlyMutualAuthentication(): SecureExtendedModeTransactionManager
+
+  /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Activate
    * Encryption](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_SecureExtendedModeTransactionManager_prepareActivateEncryption)
    *
@@ -34,12 +42,4 @@ public interface SecureExtendedModeTransactionManager :
    * @since 3.0.0
    */
   public fun prepareDeactivateEncryption(): SecureExtendedModeTransactionManager
-
-  /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Early Mutual
-   * Authentication](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_SecureExtendedModeTransactionManager_prepareEarlyMutualAuthentication)
-   *
-   * @since 3.0.0
-   */
-  public fun prepareEarlyMutualAuthentication(): SecureExtendedModeTransactionManager
 }

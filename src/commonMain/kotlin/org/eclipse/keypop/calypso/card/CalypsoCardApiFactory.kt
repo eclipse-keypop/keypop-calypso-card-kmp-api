@@ -33,6 +33,24 @@ import org.eclipse.keypop.reader.CardReader
  */
 public interface CalypsoCardApiFactory {
   /**
+   * [Normative definition -- Terminal Calypso Card API 3.0, Create Calypso Card Selection
+   * Extension](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardApiFactory_createCalypsoCardSelectionExtension)
+   *
+   * @since 3.0.0
+   */
+  public fun createCalypsoCardSelectionExtension(): CalypsoCardSelectionExtension
+
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0, Create Symmetric Crypto Security
+   * Settings](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardApiFactory_createSymmetricCryptoSecuritySettings)
+   *
+   * @since 3.0.0
+   */
+  public fun createSymmetricCryptoSecuritySettings(
+      cryptoCardTransactionManagerFactory: SymmetricCryptoCardTransactionManagerFactory
+  ): SymmetricCryptoSecuritySettings
+
+  /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Create Asymmetric Crypto Security
    * Settings](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardApiFactory_createAsymmetricCryptoSecuritySettings)
    *
@@ -41,14 +59,6 @@ public interface CalypsoCardApiFactory {
   public fun createAsymmetricCryptoSecuritySettings(
       cryptoCardTransactionManagerFactory: AsymmetricCryptoCardTransactionManagerFactory
   ): AsymmetricCryptoSecuritySettings
-
-  /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Create Calypso Card Selection
-   * Extension](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardApiFactory_createCalypsoCardSelectionExtension)
-   *
-   * @since 3.0.0
-   */
-  public fun createCalypsoCardSelectionExtension(): CalypsoCardSelectionExtension
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Create Free Transaction
@@ -60,6 +70,18 @@ public interface CalypsoCardApiFactory {
       cardReader: CardReader,
       card: CalypsoCard
   ): FreeTransactionManager
+
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0, Create Secure Regular Mode Transaction
+   * Manager](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardApiFactory_createSecureRegularModeTransactionManager)
+   *
+   * @since 3.0.0
+   */
+  public fun createSecureRegularModeTransactionManager(
+      cardReader: CardReader,
+      card: CalypsoCard,
+      securitySettings: SymmetricCryptoSecuritySettings
+  ): SecureRegularModeTransactionManager
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Create Secure Extended Mode Transaction
@@ -84,28 +106,6 @@ public interface CalypsoCardApiFactory {
       card: CalypsoCard,
       securitySettings: AsymmetricCryptoSecuritySettings
   ): SecurePkiModeTransactionManager
-
-  /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Create Secure Regular Mode Transaction
-   * Manager](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardApiFactory_createSecureRegularModeTransactionManager)
-   *
-   * @since 3.0.0
-   */
-  public fun createSecureRegularModeTransactionManager(
-      cardReader: CardReader,
-      card: CalypsoCard,
-      securitySettings: SymmetricCryptoSecuritySettings
-  ): SecureRegularModeTransactionManager
-
-  /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Create Symmetric Crypto Security
-   * Settings](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCardApiFactory_createSymmetricCryptoSecuritySettings)
-   *
-   * @since 3.0.0
-   */
-  public fun createSymmetricCryptoSecuritySettings(
-      cryptoCardTransactionManagerFactory: SymmetricCryptoCardTransactionManagerFactory
-  ): SymmetricCryptoSecuritySettings
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Set Card Revocation Status

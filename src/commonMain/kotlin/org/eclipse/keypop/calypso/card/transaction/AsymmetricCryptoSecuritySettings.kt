@@ -25,6 +25,16 @@ import org.eclipse.keypop.calypso.card.transaction.spi.PcaCertificate
 public interface AsymmetricCryptoSecuritySettings :
     SecuritySettings<AsymmetricCryptoSecuritySettings> {
   /**
+   * [Normative definition -- Terminal Calypso Card API 3.0, Add PCA
+   * Certificate](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_AsymmetricCryptoSecuritySettings_addPcaCertificate)
+   *
+   * @throws InvalidCertificateException
+   * @since 3.0.0
+   */
+  @Throws(InvalidCertificateException::class)
+  public fun addPcaCertificate(pcaCertificate: PcaCertificate): AsymmetricCryptoSecuritySettings
+
+  /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Add CA
    * Certificate](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_AsymmetricCryptoSecuritySettings_addCaCertificate)
    *
@@ -53,14 +63,4 @@ public interface AsymmetricCryptoSecuritySettings :
   public fun addCardCertificateParser(
       cardCertificateParser: CardCertificateParser
   ): AsymmetricCryptoSecuritySettings
-
-  /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Add PCA
-   * Certificate](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_AsymmetricCryptoSecuritySettings_addPcaCertificate)
-   *
-   * @throws InvalidCertificateException
-   * @since 3.0.0
-   */
-  @Throws(InvalidCertificateException::class)
-  public fun addPcaCertificate(pcaCertificate: PcaCertificate): AsymmetricCryptoSecuritySettings
 }

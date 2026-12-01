@@ -22,54 +22,12 @@ import org.eclipse.keypop.calypso.card.WriteAccessLevel
 public interface SecureSymmetricCryptoTransactionManager<
     T : SecureSymmetricCryptoTransactionManager<T>> : SecureTransactionManager<T> {
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Change
-   * Key](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_SecureSymmetricCryptoTransactionManager_prepareChangeKey)
-   *
-   * @since 3.0.0
-   */
-  public fun prepareChangeKey(
-      keyIndex: Int,
-      newKif: Byte,
-      newKvc: Byte,
-      issuerKif: Byte,
-      issuerKvc: Byte
-  ): T
-
-  /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Prepare
-   * Invalidate](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_SecureSymmetricCryptoTransactionManager_prepareInvalidate)
-   *
-   * @throws SessionBufferOverflowException
-   * @since 3.0.0
-   */
-  @Throws(SessionBufferOverflowException::class) public fun prepareInvalidate(): T
-
-  /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Open Secure
    * Session](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_SecureSymmetricCryptoTransactionManager_prepareOpenSecureSession)
    *
    * @since 3.0.0
    */
   public fun prepareOpenSecureSession(writeAccessLevel: WriteAccessLevel): T
-
-  /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Prepare
-   * Rehabilitate](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_SecureSymmetricCryptoTransactionManager_prepareRehabilitate)
-   *
-   * @throws SessionBufferOverflowException
-   * @since 3.0.0
-   */
-  @Throws(SessionBufferOverflowException::class) public fun prepareRehabilitate(): T
-
-  /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Prepare SV
-   * Debit](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_SecureSymmetricCryptoTransactionManager_prepareSvDebit)
-   *
-   * @throws SessionBufferOverflowException
-   * @since 3.0.0
-   */
-  @Throws(SessionBufferOverflowException::class)
-  public fun prepareSvDebit(amount: Int, date: ByteArray, time: ByteArray): T
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Prepare SV
@@ -91,6 +49,16 @@ public interface SecureSymmetricCryptoTransactionManager<
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Prepare SV
+   * Debit](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_SecureSymmetricCryptoTransactionManager_prepareSvDebit)
+   *
+   * @throws SessionBufferOverflowException
+   * @since 3.0.0
+   */
+  @Throws(SessionBufferOverflowException::class)
+  public fun prepareSvDebit(amount: Int, date: ByteArray, time: ByteArray): T
+
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0, Prepare SV
    * Undebit](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_SecureSymmetricCryptoTransactionManager_prepareSvUndebit)
    *
    * @throws SessionBufferOverflowException
@@ -98,4 +66,36 @@ public interface SecureSymmetricCryptoTransactionManager<
    */
   @Throws(SessionBufferOverflowException::class)
   public fun prepareSvUndebit(amount: Int, date: ByteArray, time: ByteArray): T
+
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0, Prepare
+   * Invalidate](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_SecureSymmetricCryptoTransactionManager_prepareInvalidate)
+   *
+   * @throws SessionBufferOverflowException
+   * @since 3.0.0
+   */
+  @Throws(SessionBufferOverflowException::class) public fun prepareInvalidate(): T
+
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0, Prepare
+   * Rehabilitate](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_SecureSymmetricCryptoTransactionManager_prepareRehabilitate)
+   *
+   * @throws SessionBufferOverflowException
+   * @since 3.0.0
+   */
+  @Throws(SessionBufferOverflowException::class) public fun prepareRehabilitate(): T
+
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Change
+   * Key](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_SecureSymmetricCryptoTransactionManager_prepareChangeKey)
+   *
+   * @since 3.0.0
+   */
+  public fun prepareChangeKey(
+      keyIndex: Int,
+      newKif: Byte,
+      newKvc: Byte,
+      issuerKif: Byte,
+      issuerKvc: Byte
+  ): T
 }

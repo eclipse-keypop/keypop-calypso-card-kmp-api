@@ -29,18 +29,18 @@ public interface SecureTransactionManager<T : SecureTransactionManager<T>> : Tra
   public fun getCryptoExtension(): CardTransactionCryptoExtension
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Cancel Secure
-   * Session](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_SecureTransactionManager_prepareCancelSecureSession)
-   *
-   * @since 3.0.0
-   */
-  public fun prepareCancelSecureSession(): T
-
-  /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Close Secure
    * Session](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_SecureTransactionManager_prepareCloseSecureSession)
    *
    * @since 3.0.0
    */
   public fun prepareCloseSecureSession(): T
+
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Cancel Secure
+   * Session](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_SecureTransactionManager_prepareCancelSecureSession)
+   *
+   * @since 3.0.0
+   */
+  public fun prepareCancelSecureSession(): T
 }
