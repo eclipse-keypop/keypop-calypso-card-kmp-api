@@ -242,7 +242,7 @@ public interface CalypsoCard : IsoSmartCard {
    *
    * @since 3.0.0
    */
-  public fun isDfRatified(): Boolean
+  public fun isDfRatified(): Boolean?
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Get Transaction
@@ -290,7 +290,7 @@ public interface CalypsoCard : IsoSmartCard {
    *
    * @since 3.0.0
    */
-  public fun isPinBlocked(): Boolean
+  public fun isPinBlocked(): Boolean?
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Get Remaining PIN
@@ -298,7 +298,7 @@ public interface CalypsoCard : IsoSmartCard {
    *
    * @since 3.0.0
    */
-  public fun getRemainingPinAttempts(): Int
+  public fun getRemainingPinAttempts(): Int?
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Is SV Feature
@@ -314,7 +314,7 @@ public interface CalypsoCard : IsoSmartCard {
    *
    * @since 3.0.0
    */
-  public fun getSvBalance(): Int
+  public fun getSvBalance(): Int?
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Get SV Last T
@@ -322,7 +322,7 @@ public interface CalypsoCard : IsoSmartCard {
    *
    * @since 3.0.0
    */
-  public fun getSvLastTNum(): Int
+  public fun getSvLastTNum(): Int?
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Get SV Load Log
