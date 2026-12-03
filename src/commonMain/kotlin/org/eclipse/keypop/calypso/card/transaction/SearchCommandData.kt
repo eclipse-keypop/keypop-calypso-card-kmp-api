@@ -27,11 +27,11 @@ public data class SearchCommandData(
     /** @since 3.0.0 */
     val offset: Int = 0,
     /** @since 3.0.0 */
-    val repeatedOffset: Boolean = false,
+    val shouldRepeatOffset: Boolean = false,
     /** @since 3.0.0 */
     val mask: ByteArray? = null,
     /** @since 3.0.0 */
-    val fetchFirstMatchingResult: Boolean = false
+    val shouldFetchFirstMatchingResult: Boolean = false
 ) {
 
   /**
@@ -47,9 +47,9 @@ public data class SearchCommandData(
         searchData.contentEquals(other.searchData) &&
         startAtRecord == other.startAtRecord &&
         offset == other.offset &&
-        repeatedOffset == other.repeatedOffset &&
+        shouldRepeatOffset == other.shouldRepeatOffset &&
         mask.contentEquals(other.mask) &&
-        fetchFirstMatchingResult == other.fetchFirstMatchingResult
+        shouldFetchFirstMatchingResult == other.shouldFetchFirstMatchingResult
   }
 
   /** @since 3.0.0 */
@@ -58,9 +58,9 @@ public data class SearchCommandData(
     result = 31 * result + searchData.contentHashCode()
     result = 31 * result + startAtRecord.hashCode()
     result = 31 * result + offset.hashCode()
-    result = 31 * result + repeatedOffset.hashCode()
+    result = 31 * result + shouldRepeatOffset.hashCode()
     result = 31 * result + (mask?.contentHashCode() ?: 0)
-    result = 31 * result + fetchFirstMatchingResult.hashCode()
+    result = 31 * result + shouldFetchFirstMatchingResult.hashCode()
     return result
   }
 
@@ -76,7 +76,7 @@ public data class SearchCommandData(
           ", searchData=${searchData.toHexString(HexFormat.UpperCase)}" +
           ", startAtRecord=$startAtRecord" +
           ", offset=$offset" +
-          ", repeatedOffset=$repeatedOffset" +
+          ", shouldRepeatOffset=$shouldRepeatOffset" +
           ", mask=${mask?.toHexString(HexFormat.UpperCase)}" +
-          ", fetchFirstMatchingResult=$fetchFirstMatchingResult)"
+          ", shouldFetchFirstMatchingResult=$shouldFetchFirstMatchingResult)"
 }

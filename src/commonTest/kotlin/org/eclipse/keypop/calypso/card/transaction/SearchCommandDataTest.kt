@@ -27,8 +27,8 @@ internal class SearchCommandDataTest {
     val data = SearchCommandData(sfi = 1, searchData = byteArrayOf(1, 2))
     assertEquals(1, data.startAtRecord)
     assertEquals(0, data.offset)
-    assertFalse(data.repeatedOffset)
+    assertFalse(data.shouldRepeatOffset)
     assertNull(data.mask)
-    assertFalse(data.fetchFirstMatchingResult)
+    assertFalse(data.shouldFetchFirstMatchingResult)
   }
 }

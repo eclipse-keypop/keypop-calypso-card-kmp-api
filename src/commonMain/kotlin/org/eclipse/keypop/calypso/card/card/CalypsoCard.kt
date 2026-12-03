@@ -293,12 +293,12 @@ public interface CalypsoCard : IsoSmartCard {
   public fun isPinBlocked(): Boolean
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get PIN Attempt
-   * Remaining](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getPinAttemptRemaining)
+   * [Normative definition -- Terminal Calypso Card API 3.0, Get Remaining PIN
+   * Attempts](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getRemainingPinAttempts)
    *
    * @since 3.0.0
    */
-  public fun getPinAttemptRemaining(): Int
+  public fun getRemainingPinAttempts(): Int
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Is SV Feature
