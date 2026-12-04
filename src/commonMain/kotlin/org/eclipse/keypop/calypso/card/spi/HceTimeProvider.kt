@@ -19,10 +19,10 @@ package org.eclipse.keypop.calypso.card.spi
  */
 public interface HceTimeProvider {
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get Current Local Epoch
-   * Seconds](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_HceTimeProvider_getCurrentLocalEpochSeconds)
+   * [Normative definition -- Terminal Calypso Card API 3.0, Provide Current Local Epoch
+   * Seconds](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_HceTimeProvider_provideCurrentLocalEpochSeconds)
    *
    * @since 3.0.0
    */
-  public fun getCurrentLocalEpochSeconds(): Long
+  public fun provideCurrentLocalEpochSeconds(): Long
 }

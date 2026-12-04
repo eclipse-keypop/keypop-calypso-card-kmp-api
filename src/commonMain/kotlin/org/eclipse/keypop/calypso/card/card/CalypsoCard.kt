@@ -262,11 +262,11 @@ public interface CalypsoCard : IsoSmartCard {
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Is Extended Mode
-   * Supported](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_isExtendedModeSupported)
+   * Available](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_isExtendedModeAvailable)
    *
    * @since 3.0.0
    */
-  public fun isExtendedModeSupported(): Boolean
+  public fun isExtendedModeAvailable(): Boolean
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Is Ratification On Deselect
@@ -278,11 +278,11 @@ public interface CalypsoCard : IsoSmartCard {
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Is PIN Feature
-   * Available](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_isPinFeatureAvailable)
+   * Supported](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_isPinFeatureSupported)
    *
    * @since 3.0.0
    */
-  public fun isPinFeatureAvailable(): Boolean
+  public fun isPinFeatureSupported(): Boolean
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Is PIN
@@ -302,11 +302,11 @@ public interface CalypsoCard : IsoSmartCard {
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Is SV Feature
-   * Available](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_isSvFeatureAvailable)
+   * Supported](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_isSvFeatureSupported)
    *
    * @since 3.0.0
    */
-  public fun isSvFeatureAvailable(): Boolean
+  public fun isSvFeatureSupported(): Boolean
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Get SV
