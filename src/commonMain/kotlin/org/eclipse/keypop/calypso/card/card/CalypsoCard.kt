@@ -341,34 +341,34 @@ public interface CalypsoCard : IsoSmartCard {
   public fun getSvLoadLogRecordRawData(): ByteArray?
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get SV Debit Log Last
-   * Record](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getSvDebitLogLastRecord)
+   * [Normative definition -- Terminal Calypso Card API 3.0, Get Last SV Debit Log
+   * Record](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getLastSvDebitLogRecord)
    *
    * @since 3.0.0
    */
-  public fun getSvDebitLogLastRecord(): SvDebitLogRecord?
+  public fun getLastSvDebitLogRecord(): SvDebitLogRecord?
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get SV Debit Log Last Record Raw
-   * Data](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getSvDebitLogLastRecordRawData)
+   * [Normative definition -- Terminal Calypso Card API 3.0, Get Last SV Debit Log Record Raw
+   * Data](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getLastSvDebitLogRecordRawData)
    *
    * @since 3.0.0
    */
-  public fun getSvDebitLogLastRecordRawData(): ByteArray?
+  public fun getLastSvDebitLogRecordRawData(): ByteArray?
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get SV Debit Log All
-   * Records](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getSvDebitLogAllRecords)
+   * [Normative definition -- Terminal Calypso Card API 3.0, Get All SV Debit Log
+   * Records](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getAllSvDebitLogRecords)
    *
    * @since 3.0.0
    */
-  public fun getSvDebitLogAllRecords(): List<SvDebitLogRecord>
+  public fun getAllSvDebitLogRecords(): List<SvDebitLogRecord>
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get SV Debit Log All Records Raw
-   * Data](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getSvDebitLogAllRecordsRawData)
+   * [Normative definition -- Terminal Calypso Card API 3.0, Get All SV Debit Log Records Raw
+   * Data](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getAllSvDebitLogRecordsRawData)
    *
    * @since 3.0.0
    */
-  public fun getSvDebitLogAllRecordsRawData(): List<ByteArray>
+  public fun getAllSvDebitLogRecordsRawData(): List<ByteArray>
 }
