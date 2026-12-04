@@ -317,12 +317,12 @@ public interface CalypsoCard : IsoSmartCard {
   public fun getSvBalance(): Int?
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get SV Last T
-   * Num](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getSvLastTNum)
+   * [Normative definition -- Terminal Calypso Card API 3.0, Get Last SV Transaction
+   * Number](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getLastSvTransactionNumber)
    *
    * @since 3.0.0
    */
-  public fun getSvLastTNum(): Int?
+  public fun getLastSvTransactionNumber(): Int?
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Get SV Load Log
