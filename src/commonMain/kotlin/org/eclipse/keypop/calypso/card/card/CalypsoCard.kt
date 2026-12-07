@@ -21,172 +21,172 @@ import org.eclipse.keypop.reader.selection.spi.IsoSmartCard
  */
 public interface CalypsoCard : IsoSmartCard {
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get Product
-   * Type](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getProductType)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `productType`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_productType)
    *
    * @since 3.0.0
    */
-  public fun getProductType(): CalypsoCardProductType
+  public val productType: CalypsoCardProductType
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Is
-   * HCE](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_isHce)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `isHce`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isHce)
    *
    * @since 3.0.0
    */
-  public fun isHce(): Boolean
+  public val isHce: Boolean
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Is HCE Token
-   * Valid](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_isHceTokenValid)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `isHceTokenValid`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isHceTokenValid)
    *
    * @since 3.0.0
    */
-  public fun isHceTokenValid(): Boolean?
+  public val isHceTokenValid: Boolean?
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get HCE Token Expiry Local Epoch
-   * Seconds](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getHceTokenExpiryLocalEpochSeconds)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `hceTokenExpiryLocalEpochSeconds`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_hceTokenExpiryLocalEpochSeconds)
    *
    * @since 3.0.0
    */
-  public fun getHceTokenExpiryLocalEpochSeconds(): Long?
+  public val hceTokenExpiryLocalEpochSeconds: Long?
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Is DF
-   * Invalidated](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_isDfInvalidated)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `isDfInvalidated`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isDfInvalidated)
    *
    * @since 3.0.0
    */
-  public fun isDfInvalidated(): Boolean
+  public val isDfInvalidated: Boolean
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Is
-   * Revoked](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_isRevoked)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `isRevoked`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isRevoked)
    *
    * @since 3.0.0
    */
-  public fun isRevoked(): Boolean?
+  public val isRevoked: Boolean?
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get DF
-   * Name](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getDfName)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `dfName`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_dfName)
    *
    * @since 3.0.0
    */
-  public fun getDfName(): ByteArray
+  public val dfName: ByteArray
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get Application Serial
-   * Number](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getApplicationSerialNumber)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `applicationSerialNumber`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_applicationSerialNumber)
    *
    * @since 3.0.0
    */
-  public fun getApplicationSerialNumber(): ByteArray
+  public val applicationSerialNumber: ByteArray
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get Startup Info Raw
-   * Data](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getStartupInfoRawData)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `startupInfoRawData`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_startupInfoRawData)
    *
    * @since 3.0.0
    */
-  public fun getStartupInfoRawData(): ByteArray
+  public val startupInfoRawData: ByteArray
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get
-   * Platform](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getPlatform)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `platform`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_platform)
    *
    * @since 3.0.0
    */
-  public fun getPlatform(): Byte
+  public val platform: Byte
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get Application
-   * Type](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getApplicationType)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `applicationType`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_applicationType)
    *
    * @since 3.0.0
    */
-  public fun getApplicationType(): Byte
+  public val applicationType: Byte
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get Application
-   * Subtype](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getApplicationSubtype)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `applicationSubtype`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_applicationSubtype)
    *
    * @since 3.0.0
    */
-  public fun getApplicationSubtype(): Byte
+  public val applicationSubtype: Byte
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get Software
-   * Issuer](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getSoftwareIssuer)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `softwareIssuer`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_softwareIssuer)
    *
    * @since 3.0.0
    */
-  public fun getSoftwareIssuer(): Byte
+  public val softwareIssuer: Byte
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get Software
-   * Version](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getSoftwareVersion)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `softwareVersion`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_softwareVersion)
    *
    * @since 3.0.0
    */
-  public fun getSoftwareVersion(): Byte
+  public val softwareVersion: Byte
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get Software
-   * Revision](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getSoftwareRevision)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `softwareRevision`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_softwareRevision)
    *
    * @since 3.0.0
    */
-  public fun getSoftwareRevision(): Byte
+  public val softwareRevision: Byte
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get Session
-   * Modification](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getSessionModification)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `sessionModification`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_sessionModification)
    *
    * @since 3.0.0
    */
-  public fun getSessionModification(): Byte
+  public val sessionModification: Byte
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get Traceability
-   * Information](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getTraceabilityInformation)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `traceabilityInformation`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_traceabilityInformation)
    *
    * @since 3.0.0
    */
-  public fun getTraceabilityInformation(): ByteArray
+  public val traceabilityInformation: ByteArray
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get Card Public
-   * Key](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getCardPublicKey)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `cardPublicKey`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_cardPublicKey)
    *
    * @since 3.0.0
    */
-  public fun getCardPublicKey(): ByteArray
+  public val cardPublicKey: ByteArray
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get Card
-   * Certificate](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getCardCertificate)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `cardCertificate`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_cardCertificate)
    *
    * @since 3.0.0
    */
-  public fun getCardCertificate(): ByteArray
+  public val cardCertificate: ByteArray
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get CA
-   * Certificate](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getCaCertificate)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `caCertificate`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_caCertificate)
    *
    * @since 3.0.0
    */
-  public fun getCaCertificate(): ByteArray
+  public val caCertificate: ByteArray
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get Directory
-   * Header](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getDirectoryHeader)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `directoryHeader`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_directoryHeader)
    *
    * @since 3.0.0
    */
-  public fun getDirectoryHeader(): DirectoryHeader?
+  public val directoryHeader: DirectoryHeader?
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, File By
@@ -205,12 +205,12 @@ public interface CalypsoCard : IsoSmartCard {
   public fun fileByLid(lid: Short): ElementaryFile?
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get
-   * Files](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getFiles)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `files`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_files)
    *
    * @since 3.0.0
    */
-  public fun getFiles(): Set<ElementaryFile>
+  public val files: Set<ElementaryFile>
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Counter Values By
@@ -237,138 +237,138 @@ public interface CalypsoCard : IsoSmartCard {
   public fun matchingRecordNumbers(commandId: Int): List<Int>?
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Is DF
-   * Ratified](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_isDfRatified)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `isDfRatified`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isDfRatified)
    *
    * @since 3.0.0
    */
-  public fun isDfRatified(): Boolean?
+  public val isDfRatified: Boolean?
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get Transaction
-   * Counter](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getTransactionCounter)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `transactionCounter`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_transactionCounter)
    *
    * @since 3.0.0
    */
-  public fun getTransactionCounter(): Int?
+  public val transactionCounter: Int?
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Is PKI Mode
-   * Supported](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_isPkiModeSupported)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `isPkiModeSupported`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isPkiModeSupported)
    *
    * @since 3.0.0
    */
-  public fun isPkiModeSupported(): Boolean
+  public val isPkiModeSupported: Boolean
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Is Extended Mode
-   * Available](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_isExtendedModeAvailable)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `isExtendedModeAvailable`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isExtendedModeAvailable)
    *
    * @since 3.0.0
    */
-  public fun isExtendedModeAvailable(): Boolean
+  public val isExtendedModeAvailable: Boolean
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Is Ratification On Deselect
-   * Supported](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_isRatificationOnDeselectSupported)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `isRatificationOnDeselectSupported`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isRatificationOnDeselectSupported)
    *
    * @since 3.0.0
    */
-  public fun isRatificationOnDeselectSupported(): Boolean
+  public val isRatificationOnDeselectSupported: Boolean
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Is PIN Feature
-   * Supported](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_isPinFeatureSupported)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `isPinFeatureSupported`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isPinFeatureSupported)
    *
    * @since 3.0.0
    */
-  public fun isPinFeatureSupported(): Boolean
+  public val isPinFeatureSupported: Boolean
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Is PIN
-   * Blocked](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_isPinBlocked)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `isPinBlocked`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isPinBlocked)
    *
    * @since 3.0.0
    */
-  public fun isPinBlocked(): Boolean?
+  public val isPinBlocked: Boolean?
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get Remaining PIN
-   * Attempts](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getRemainingPinAttempts)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `remainingPinAttempts`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_remainingPinAttempts)
    *
    * @since 3.0.0
    */
-  public fun getRemainingPinAttempts(): Int?
+  public val remainingPinAttempts: Int?
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Is SV Feature
-   * Supported](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_isSvFeatureSupported)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `isSvFeatureSupported`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_isSvFeatureSupported)
    *
    * @since 3.0.0
    */
-  public fun isSvFeatureSupported(): Boolean
+  public val isSvFeatureSupported: Boolean
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get SV
-   * Balance](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getSvBalance)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `svBalance`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_svBalance)
    *
    * @since 3.0.0
    */
-  public fun getSvBalance(): Int?
+  public val svBalance: Int?
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get Last SV Transaction
-   * Number](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getLastSvTransactionNumber)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `lastSvTransactionNumber`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_lastSvTransactionNumber)
    *
    * @since 3.0.0
    */
-  public fun getLastSvTransactionNumber(): Int?
+  public val lastSvTransactionNumber: Int?
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get SV Load Log
-   * Record](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getSvLoadLogRecord)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `svLoadLogRecord`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_svLoadLogRecord)
    *
    * @since 3.0.0
    */
-  public fun getSvLoadLogRecord(): SvLoadLogRecord?
+  public val svLoadLogRecord: SvLoadLogRecord?
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get SV Load Log Record Raw
-   * Data](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getSvLoadLogRecordRawData)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `svLoadLogRecordRawData`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_svLoadLogRecordRawData)
    *
    * @since 3.0.0
    */
-  public fun getSvLoadLogRecordRawData(): ByteArray?
+  public val svLoadLogRecordRawData: ByteArray?
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get Last SV Debit Log
-   * Record](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getLastSvDebitLogRecord)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `lastSvDebitLogRecord`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_lastSvDebitLogRecord)
    *
    * @since 3.0.0
    */
-  public fun getLastSvDebitLogRecord(): SvDebitLogRecord?
+  public val lastSvDebitLogRecord: SvDebitLogRecord?
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get Last SV Debit Log Record Raw
-   * Data](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getLastSvDebitLogRecordRawData)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `lastSvDebitLogRecordRawData`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_lastSvDebitLogRecordRawData)
    *
    * @since 3.0.0
    */
-  public fun getLastSvDebitLogRecordRawData(): ByteArray?
+  public val lastSvDebitLogRecordRawData: ByteArray?
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get All SV Debit Log
-   * Records](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getAllSvDebitLogRecords)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `allSvDebitLogRecords`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_allSvDebitLogRecords)
    *
    * @since 3.0.0
    */
-  public fun getAllSvDebitLogRecords(): List<SvDebitLogRecord>
+  public val allSvDebitLogRecords: List<SvDebitLogRecord>
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get All SV Debit Log Records Raw
-   * Data](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_getAllSvDebitLogRecordsRawData)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `allSvDebitLogRecordsRawData`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_allSvDebitLogRecordsRawData)
    *
    * @since 3.0.0
    */
-  public fun getAllSvDebitLogRecordsRawData(): List<ByteArray>
+  public val allSvDebitLogRecordsRawData: List<ByteArray>
 }

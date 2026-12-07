@@ -21,12 +21,12 @@ import org.eclipse.keypop.calypso.card.transaction.spi.CardTransactionCryptoExte
  */
 public interface SecureTransactionManager<T : SecureTransactionManager<T>> : TransactionManager<T> {
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Get Crypto
-   * Extension](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_SecureTransactionManager_getCryptoExtension)
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `cryptoExtension`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_SecureTransactionManager_cryptoExtension)
    *
    * @since 3.0.0
    */
-  public fun getCryptoExtension(): CardTransactionCryptoExtension
+  public val cryptoExtension: CardTransactionCryptoExtension
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Close Secure
