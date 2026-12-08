@@ -24,6 +24,22 @@ import org.eclipse.keypop.reader.transaction.spi.IsoCardTransactionManager
  */
 public interface TransactionManager<T : TransactionManager<T>> : IsoCardTransactionManager {
   /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `secureSessionState`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_TransactionManager_secureSessionState)
+   *
+   * @since 3.0.0
+   */
+  public val secureSessionState: SecureSessionState
+
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `exchangedApdus`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_TransactionManager_exchangedApdus)
+   *
+   * @since 3.0.0
+   */
+  public val exchangedApdus: List<ByteArray>
+
+  /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Select File By
    * LID](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_TransactionManager_prepareSelectFileByLid)
    *
@@ -255,20 +271,4 @@ public interface TransactionManager<T : TransactionManager<T>> : IsoCardTransact
    * @since 3.0.0
    */
   public fun prepareGenerateAsymmetricKeyPair(): T
-
-  /**
-   * [Normative definition -- Terminal Calypso Card API 3.0,
-   * `secureSessionState`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_TransactionManager_secureSessionState)
-   *
-   * @since 3.0.0
-   */
-  public val secureSessionState: SecureSessionState
-
-  /**
-   * [Normative definition -- Terminal Calypso Card API 3.0,
-   * `exchangedApdus`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_TransactionManager_exchangedApdus)
-   *
-   * @since 3.0.0
-   */
-  public val exchangedApdus: List<ByteArray>
 }

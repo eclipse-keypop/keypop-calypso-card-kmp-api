@@ -11,13 +11,18 @@
  ************************************************************************************** */
 package org.eclipse.keypop.calypso.card.transaction
 
+import kotlin.jvm.JvmName
+import kotlin.jvm.JvmOverloads
+
 /**
  * [Normative definition -- Terminal Calypso Card API 3.0, Search Command
  * Data](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SearchCommandData)
  *
  * @since 3.0.0
  */
-public data class SearchCommandData(
+public data class SearchCommandData
+@JvmOverloads
+constructor(
     /** @since 3.0.0 */
     val sfi: Byte,
     /** @since 3.0.0 */
@@ -27,10 +32,11 @@ public data class SearchCommandData(
     /** @since 3.0.0 */
     val offset: Int = 0,
     /** @since 3.0.0 */
-    val shouldRepeatOffset: Boolean = false,
+    @get:JvmName("shouldRepeatOffset") val shouldRepeatOffset: Boolean = false,
     /** @since 3.0.0 */
     val mask: ByteArray? = null,
     /** @since 3.0.0 */
+    @get:JvmName("shouldFetchFirstMatchingResult")
     val shouldFetchFirstMatchingResult: Boolean = false
 ) {
 

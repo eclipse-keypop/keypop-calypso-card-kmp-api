@@ -189,52 +189,12 @@ public interface CalypsoCard : IsoSmartCard {
   public val directoryHeader: DirectoryHeader?
 
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, File By
-   * SFI](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_fileBySfi)
-   *
-   * @since 3.0.0
-   */
-  public fun fileBySfi(sfi: Byte): ElementaryFile?
-
-  /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, File By
-   * LID](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_fileByLid)
-   *
-   * @since 3.0.0
-   */
-  public fun fileByLid(lid: Short): ElementaryFile?
-
-  /**
    * [Normative definition -- Terminal Calypso Card API 3.0,
    * `files`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#prop_CalypsoCard_files)
    *
    * @since 3.0.0
    */
   public val files: Set<ElementaryFile>
-
-  /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Counter Values By
-   * SFI](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_counterValuesBySfi)
-   *
-   * @since 3.0.0
-   */
-  public fun counterValuesBySfi(sfi: Byte): Map<Int, Int>?
-
-  /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Counter Values By
-   * LID](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_counterValuesByLid)
-   *
-   * @since 3.0.0
-   */
-  public fun counterValuesByLid(lid: Short): Map<Int, Int>?
-
-  /**
-   * [Normative definition -- Terminal Calypso Card API 3.0, Matching Record
-   * Numbers](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_matchingRecordNumbers)
-   *
-   * @since 3.0.0
-   */
-  public fun matchingRecordNumbers(commandId: Int): List<Int>?
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0,
@@ -371,4 +331,44 @@ public interface CalypsoCard : IsoSmartCard {
    * @since 3.0.0
    */
   public val allSvDebitLogRecordsRawData: List<ByteArray>
+
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0, File By
+   * SFI](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_fileBySfi)
+   *
+   * @since 3.0.0
+   */
+  public fun fileBySfi(sfi: Byte): ElementaryFile?
+
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0, File By
+   * LID](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_fileByLid)
+   *
+   * @since 3.0.0
+   */
+  public fun fileByLid(lid: Short): ElementaryFile?
+
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0, Counter Values By
+   * SFI](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_counterValuesBySfi)
+   *
+   * @since 3.0.0
+   */
+  public fun counterValuesBySfi(sfi: Byte): Map<Int, Int>?
+
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0, Counter Values By
+   * LID](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_counterValuesByLid)
+   *
+   * @since 3.0.0
+   */
+  public fun counterValuesByLid(lid: Short): Map<Int, Int>?
+
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0, Matching Record
+   * Numbers](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_CalypsoCard_matchingRecordNumbers)
+   *
+   * @since 3.0.0
+   */
+  public fun matchingRecordNumbers(commandId: Int): List<Int>?
 }

@@ -11,11 +11,14 @@
  ************************************************************************************** */
 package org.eclipse.keypop.calypso.card.transaction
 
+import kotlin.jvm.JvmOverloads
+
 /**
  * [Normative definition -- Terminal Calypso Card API 3.0, Invalid
  * PIN](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_InvalidPin)
  *
  * @since 3.0.0
  */
-public open class InvalidPinException(message: String, cause: Throwable? = null) :
-    RuntimeException(message, cause)
+public open class InvalidPinException
+@JvmOverloads
+constructor(message: String, cause: Throwable? = null) : RuntimeException(message, cause)

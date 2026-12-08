@@ -11,11 +11,14 @@
  ************************************************************************************** */
 package org.eclipse.keypop.calypso.card.transaction
 
+import kotlin.jvm.JvmOverloads
+
 /**
  * [Normative definition -- Terminal Calypso Card API 3.0, Crypto
  * IO](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_CryptoIO)
  *
  * @since 3.0.0
  */
-public open class CryptoIOException(message: String, cause: Throwable? = null) :
-    RuntimeException(message, cause)
+public open class CryptoIOException
+@JvmOverloads
+constructor(message: String, cause: Throwable? = null) : RuntimeException(message, cause)

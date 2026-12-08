@@ -11,11 +11,14 @@
  ************************************************************************************** */
 package org.eclipse.keypop.calypso.card.transaction
 
+import kotlin.jvm.JvmOverloads
+
 /**
  * [Normative definition -- Terminal Calypso Card API 3.0, Invalid Card
  * Signature](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_InvalidCardSignature)
  *
  * @since 3.0.0
  */
-public open class InvalidCardSignatureException(message: String, cause: Throwable? = null) :
-    RuntimeException(message, cause)
+public open class InvalidCardSignatureException
+@JvmOverloads
+constructor(message: String, cause: Throwable? = null) : RuntimeException(message, cause)

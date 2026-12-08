@@ -11,11 +11,14 @@
  ************************************************************************************** */
 package org.eclipse.keypop.calypso.card.transaction
 
+import kotlin.jvm.JvmOverloads
+
 /**
  * [Normative definition -- Terminal Calypso Card API 3.0, Card Signature Not
  * Verifiable](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_CardSignatureNotVerifiable)
  *
  * @since 3.0.0
  */
-public open class CardSignatureNotVerifiableException(message: String, cause: Throwable? = null) :
-    RuntimeException(message, cause)
+public open class CardSignatureNotVerifiableException
+@JvmOverloads
+constructor(message: String, cause: Throwable? = null) : RuntimeException(message, cause)
