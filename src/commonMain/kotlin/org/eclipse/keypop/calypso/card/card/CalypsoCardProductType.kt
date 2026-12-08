@@ -18,16 +18,46 @@ package org.eclipse.keypop.calypso.card.card
  * @since 3.0.0
  */
 public enum class CalypsoCardProductType {
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `PRIME_REVISION_1`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_CalypsoCardProductType)
+   *
+   * @since 3.0.0
+   */
   PRIME_REVISION_1,
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `PRIME_REVISION_2`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_CalypsoCardProductType)
+   *
+   * @since 3.0.0
+   */
   PRIME_REVISION_2,
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `PRIME_REVISION_3`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_CalypsoCardProductType)
+   *
+   * @since 3.0.0
+   */
   PRIME_REVISION_3,
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `LIGHT`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_CalypsoCardProductType)
+   *
+   * @since 3.0.0
+   */
   LIGHT,
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `BASIC`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_CalypsoCardProductType)
+   *
+   * @since 3.0.0
+   */
   BASIC,
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `UNKNOWN`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_CalypsoCardProductType)
+   *
+   * @since 3.0.0
+   */
   UNKNOWN
 }

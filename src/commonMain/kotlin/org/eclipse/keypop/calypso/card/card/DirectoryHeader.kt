@@ -20,17 +20,47 @@ import org.eclipse.keypop.calypso.card.WriteAccessLevel
  * @since 3.0.0
  */
 public data class DirectoryHeader(
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `lid`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_DirectoryHeader)
+     *
+     * @since 3.0.0
+     */
     val lid: Short,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `dfStatus`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_DirectoryHeader)
+     *
+     * @since 3.0.0
+     */
     val dfStatus: Byte,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `accessConditions`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_DirectoryHeader)
+     *
+     * @since 3.0.0
+     */
     val accessConditions: ByteArray,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `keyIndexes`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_DirectoryHeader)
+     *
+     * @since 3.0.0
+     */
     val keyIndexes: ByteArray,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `kifByAccessLevel`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_DirectoryHeader)
+     *
+     * @since 3.0.0
+     */
     val kifByAccessLevel: Map<WriteAccessLevel, Byte>,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `kvcByAccessLevel`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_DirectoryHeader)
+     *
+     * @since 3.0.0
+     */
     val kvcByAccessLevel: Map<WriteAccessLevel, Byte>
 ) {
 

@@ -18,14 +18,39 @@ package org.eclipse.keypop.calypso.card.transaction
  * @since 3.0.0
  */
 public enum class SecureSessionState {
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `NO_SESSION`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SecureSessionState)
+   *
+   * @since 3.0.0
+   */
   NO_SESSION,
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `ASYMMETRIC`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SecureSessionState)
+   *
+   * @since 3.0.0
+   */
   ASYMMETRIC,
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `SYMMETRIC_PERSONALIZATION`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SecureSessionState)
+   *
+   * @since 3.0.0
+   */
   SYMMETRIC_PERSONALIZATION,
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `SYMMETRIC_LOAD`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SecureSessionState)
+   *
+   * @since 3.0.0
+   */
   SYMMETRIC_LOAD,
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `SYMMETRIC_DEBIT`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SecureSessionState)
+   *
+   * @since 3.0.0
+   */
   SYMMETRIC_DEBIT
 }

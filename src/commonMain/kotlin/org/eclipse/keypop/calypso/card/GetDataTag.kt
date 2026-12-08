@@ -18,18 +18,53 @@ package org.eclipse.keypop.calypso.card
  * @since 3.0.0
  */
 public enum class GetDataTag {
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `FCP_FOR_CURRENT_FILE`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_GetDataTag)
+   *
+   * @since 3.0.0
+   */
   FCP_FOR_CURRENT_FILE,
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `FCI_FOR_CURRENT_DF`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_GetDataTag)
+   *
+   * @since 3.0.0
+   */
   FCI_FOR_CURRENT_DF,
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `EF_LIST`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_GetDataTag)
+   *
+   * @since 3.0.0
+   */
   EF_LIST,
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `TRACEABILITY_INFORMATION`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_GetDataTag)
+   *
+   * @since 3.0.0
+   */
   TRACEABILITY_INFORMATION,
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `CARD_PUBLIC_KEY`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_GetDataTag)
+   *
+   * @since 3.0.0
+   */
   CARD_PUBLIC_KEY,
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `CARD_CERTIFICATE`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_GetDataTag)
+   *
+   * @since 3.0.0
+   */
   CARD_CERTIFICATE,
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `CA_CERTIFICATE`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_GetDataTag)
+   *
+   * @since 3.0.0
+   */
   CA_CERTIFICATE
 }

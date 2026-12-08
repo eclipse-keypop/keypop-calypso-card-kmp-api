@@ -18,21 +18,61 @@ package org.eclipse.keypop.calypso.card.card
  * @since 3.0.0
  */
 public data class SvDebitLogRecord(
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `debitDate`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SvDebitLogRecord)
+     *
+     * @since 3.0.0
+     */
     val debitDate: ByteArray,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `debitTime`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SvDebitLogRecord)
+     *
+     * @since 3.0.0
+     */
     val debitTime: ByteArray,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `amount`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SvDebitLogRecord)
+     *
+     * @since 3.0.0
+     */
     val amount: Int,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `balance`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SvDebitLogRecord)
+     *
+     * @since 3.0.0
+     */
     val balance: Int,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `kvc`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SvDebitLogRecord)
+     *
+     * @since 3.0.0
+     */
     val kvc: Byte,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `samId`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SvDebitLogRecord)
+     *
+     * @since 3.0.0
+     */
     val samId: ByteArray,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `samTNum`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SvDebitLogRecord)
+     *
+     * @since 3.0.0
+     */
     val samTNum: Int,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `svTNum`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SvDebitLogRecord)
+     *
+     * @since 3.0.0
+     */
     val svTNum: Int
 ) {
 

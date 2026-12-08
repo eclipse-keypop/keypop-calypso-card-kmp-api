@@ -18,6 +18,11 @@ package org.eclipse.keypop.calypso.card
  * @since 3.0.0
  */
 public object CalypsoCardApiProperties {
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `VERSION`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_CalypsoCardApiProperties)
+   *
+   * @since 3.0.0
+   */
   public const val VERSION: String = "3.0"
 }

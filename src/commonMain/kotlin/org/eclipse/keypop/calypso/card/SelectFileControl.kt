@@ -18,10 +18,25 @@ package org.eclipse.keypop.calypso.card
  * @since 3.0.0
  */
 public enum class SelectFileControl {
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `FIRST_EF`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SelectFileControl)
+   *
+   * @since 3.0.0
+   */
   FIRST_EF,
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `NEXT_EF`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SelectFileControl)
+   *
+   * @since 3.0.0
+   */
   NEXT_EF,
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `CURRENT_DF`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SelectFileControl)
+   *
+   * @since 3.0.0
+   */
   CURRENT_DF
 }

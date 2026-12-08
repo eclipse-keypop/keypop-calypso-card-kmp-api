@@ -23,19 +23,54 @@ import kotlin.jvm.JvmOverloads
 public data class SearchCommandData
 @JvmOverloads
 constructor(
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `sfi`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SearchCommandData)
+     *
+     * @since 3.0.0
+     */
     val sfi: Byte,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `searchData`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SearchCommandData)
+     *
+     * @since 3.0.0
+     */
     val searchData: ByteArray,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `startAtRecord`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SearchCommandData)
+     *
+     * @since 3.0.0
+     */
     val startAtRecord: Int = 1,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `offset`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SearchCommandData)
+     *
+     * @since 3.0.0
+     */
     val offset: Int = 0,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `shouldRepeatOffset`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SearchCommandData)
+     *
+     * @since 3.0.0
+     */
     @get:JvmName("shouldRepeatOffset") val shouldRepeatOffset: Boolean = false,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `mask`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SearchCommandData)
+     *
+     * @since 3.0.0
+     */
     val mask: ByteArray? = null,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `shouldFetchFirstMatchingResult`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SearchCommandData)
+     *
+     * @since 3.0.0
+     */
     @get:JvmName("shouldFetchFirstMatchingResult")
     val shouldFetchFirstMatchingResult: Boolean = false
 ) {

@@ -18,21 +18,61 @@ package org.eclipse.keypop.calypso.card.card
  * @since 3.0.0
  */
 public data class FileHeader(
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `lid`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_FileHeader)
+     *
+     * @since 3.0.0
+     */
     val lid: Short,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `dfStatus`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_FileHeader)
+     *
+     * @since 3.0.0
+     */
     val dfStatus: Byte?,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `efType`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_FileHeader)
+     *
+     * @since 3.0.0
+     */
     val efType: ElementaryFileType,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `recordsNumber`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_FileHeader)
+     *
+     * @since 3.0.0
+     */
     val recordsNumber: Int,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `recordSize`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_FileHeader)
+     *
+     * @since 3.0.0
+     */
     val recordSize: Int,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `accessConditions`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_FileHeader)
+     *
+     * @since 3.0.0
+     */
     val accessConditions: ByteArray,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `keyIndexes`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_FileHeader)
+     *
+     * @since 3.0.0
+     */
     val keyIndexes: ByteArray,
-    /** @since 3.0.0 */
+    /**
+     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * `sharedReference`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_FileHeader)
+     *
+     * @since 3.0.0
+     */
     val sharedReference: Short?
 ) {
 

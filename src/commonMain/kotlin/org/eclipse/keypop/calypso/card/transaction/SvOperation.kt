@@ -18,8 +18,18 @@ package org.eclipse.keypop.calypso.card.transaction
  * @since 3.0.0
  */
 public enum class SvOperation {
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `RELOAD`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SvOperation)
+   *
+   * @since 3.0.0
+   */
   RELOAD,
-  /** @since 3.0.0 */
+  /**
+   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * `DEBIT_UNDEBIT`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SvOperation)
+   *
+   * @since 3.0.0
+   */
   DEBIT_UNDEBIT
 }
