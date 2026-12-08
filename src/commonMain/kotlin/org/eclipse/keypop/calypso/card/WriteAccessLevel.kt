@@ -19,21 +19,21 @@ package org.eclipse.keypop.calypso.card
  */
 public enum class WriteAccessLevel {
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * [Normative definition -- Terminal Calypso Card API 3.0, Write Access Level, row
    * `PERSONALIZATION`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_WriteAccessLevel)
    *
    * @since 3.0.0
    */
   PERSONALIZATION,
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * [Normative definition -- Terminal Calypso Card API 3.0, Write Access Level, row
    * `LOAD`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_WriteAccessLevel)
    *
    * @since 3.0.0
    */
   LOAD,
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * [Normative definition -- Terminal Calypso Card API 3.0, Write Access Level, row
    * `DEBIT`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_WriteAccessLevel)
    *
    * @since 3.0.0

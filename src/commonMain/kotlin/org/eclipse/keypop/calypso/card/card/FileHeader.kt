@@ -19,56 +19,56 @@ package org.eclipse.keypop.calypso.card.card
  */
 public data class FileHeader(
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, File Header, row
      * `lid`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_FileHeader)
      *
      * @since 3.0.0
      */
     val lid: Short,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, File Header, row
      * `dfStatus`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_FileHeader)
      *
      * @since 3.0.0
      */
     val dfStatus: Byte?,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, File Header, row
      * `efType`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_FileHeader)
      *
      * @since 3.0.0
      */
     val efType: ElementaryFileType,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, File Header, row
      * `recordsNumber`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_FileHeader)
      *
      * @since 3.0.0
      */
     val recordsNumber: Int,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, File Header, row
      * `recordSize`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_FileHeader)
      *
      * @since 3.0.0
      */
     val recordSize: Int,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, File Header, row
      * `accessConditions`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_FileHeader)
      *
      * @since 3.0.0
      */
     val accessConditions: ByteArray,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, File Header, row
      * `keyIndexes`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_FileHeader)
      *
      * @since 3.0.0
      */
     val keyIndexes: ByteArray,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, File Header, row
      * `sharedReference`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_FileHeader)
      *
      * @since 3.0.0

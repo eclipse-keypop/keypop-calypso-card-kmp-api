@@ -21,42 +21,42 @@ import org.eclipse.keypop.calypso.card.WriteAccessLevel
  */
 public data class DirectoryHeader(
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, Directory Header, row
      * `lid`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_DirectoryHeader)
      *
      * @since 3.0.0
      */
     val lid: Short,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, Directory Header, row
      * `dfStatus`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_DirectoryHeader)
      *
      * @since 3.0.0
      */
     val dfStatus: Byte,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, Directory Header, row
      * `accessConditions`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_DirectoryHeader)
      *
      * @since 3.0.0
      */
     val accessConditions: ByteArray,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, Directory Header, row
      * `keyIndexes`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_DirectoryHeader)
      *
      * @since 3.0.0
      */
     val keyIndexes: ByteArray,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, Directory Header, row
      * `kifByAccessLevel`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_DirectoryHeader)
      *
      * @since 3.0.0
      */
     val kifByAccessLevel: Map<WriteAccessLevel, Byte>,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, Directory Header, row
      * `kvcByAccessLevel`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_DirectoryHeader)
      *
      * @since 3.0.0

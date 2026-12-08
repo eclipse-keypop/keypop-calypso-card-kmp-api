@@ -19,21 +19,21 @@ package org.eclipse.keypop.calypso.card.card
  */
 public data class ElementaryFile(
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, Elementary File, row
      * `sfi`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_ElementaryFile)
      *
      * @since 3.0.0
      */
     val sfi: Byte,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, Elementary File, row
      * `header`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_ElementaryFile)
      *
      * @since 3.0.0
      */
     val header: FileHeader?,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, Elementary File, row
      * `records`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_ElementaryFile)
      *
      * @since 3.0.0

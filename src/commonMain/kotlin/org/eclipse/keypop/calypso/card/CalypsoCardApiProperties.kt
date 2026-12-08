@@ -19,7 +19,7 @@ package org.eclipse.keypop.calypso.card
  */
 public object CalypsoCardApiProperties {
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * [Normative definition -- Terminal Calypso Card API 3.0, Calypso Card API Properties, row
    * `VERSION`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_CalypsoCardApiProperties)
    *
    * @since 3.0.0

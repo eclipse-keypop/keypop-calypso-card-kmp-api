@@ -19,63 +19,63 @@ package org.eclipse.keypop.calypso.card.card
  */
 public data class SvLoadLogRecord(
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, SV Load Log Record, row
      * `loadDate`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SvLoadLogRecord)
      *
      * @since 3.0.0
      */
     val loadDate: ByteArray,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, SV Load Log Record, row
      * `loadTime`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SvLoadLogRecord)
      *
      * @since 3.0.0
      */
     val loadTime: ByteArray,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, SV Load Log Record, row
      * `amount`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SvLoadLogRecord)
      *
      * @since 3.0.0
      */
     val amount: Int,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, SV Load Log Record, row
      * `balance`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SvLoadLogRecord)
      *
      * @since 3.0.0
      */
     val balance: Int,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, SV Load Log Record, row
      * `freeData`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SvLoadLogRecord)
      *
      * @since 3.0.0
      */
     val freeData: ByteArray,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, SV Load Log Record, row
      * `kvc`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SvLoadLogRecord)
      *
      * @since 3.0.0
      */
     val kvc: Byte,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, SV Load Log Record, row
      * `samId`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SvLoadLogRecord)
      *
      * @since 3.0.0
      */
     val samId: ByteArray,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, SV Load Log Record, row
      * `samTNum`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SvLoadLogRecord)
      *
      * @since 3.0.0
      */
     val samTNum: Int,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, SV Load Log Record, row
      * `svTNum`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SvLoadLogRecord)
      *
      * @since 3.0.0

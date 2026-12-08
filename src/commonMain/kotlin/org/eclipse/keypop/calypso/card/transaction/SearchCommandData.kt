@@ -24,49 +24,49 @@ public data class SearchCommandData
 @JvmOverloads
 constructor(
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, Search Command Data, row
      * `sfi`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SearchCommandData)
      *
      * @since 3.0.0
      */
     val sfi: Byte,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, Search Command Data, row
      * `searchData`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SearchCommandData)
      *
      * @since 3.0.0
      */
     val searchData: ByteArray,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, Search Command Data, row
      * `startAtRecord`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SearchCommandData)
      *
      * @since 3.0.0
      */
     val startAtRecord: Int = 1,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, Search Command Data, row
      * `offset`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SearchCommandData)
      *
      * @since 3.0.0
      */
     val offset: Int = 0,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, Search Command Data, row
      * `shouldRepeatOffset`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SearchCommandData)
      *
      * @since 3.0.0
      */
     @get:JvmName("shouldRepeatOffset") val shouldRepeatOffset: Boolean = false,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, Search Command Data, row
      * `mask`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SearchCommandData)
      *
      * @since 3.0.0
      */
     val mask: ByteArray? = null,
     /**
-     * [Normative definition -- Terminal Calypso Card API 3.0,
+     * [Normative definition -- Terminal Calypso Card API 3.0, Search Command Data, row
      * `shouldFetchFirstMatchingResult`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_SearchCommandData)
      *
      * @since 3.0.0

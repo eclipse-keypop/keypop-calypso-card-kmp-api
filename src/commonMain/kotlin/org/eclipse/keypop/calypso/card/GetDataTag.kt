@@ -19,49 +19,49 @@ package org.eclipse.keypop.calypso.card
  */
 public enum class GetDataTag {
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * [Normative definition -- Terminal Calypso Card API 3.0, Get Data Tag, row
    * `FCP_FOR_CURRENT_FILE`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_GetDataTag)
    *
    * @since 3.0.0
    */
   FCP_FOR_CURRENT_FILE,
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * [Normative definition -- Terminal Calypso Card API 3.0, Get Data Tag, row
    * `FCI_FOR_CURRENT_DF`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_GetDataTag)
    *
    * @since 3.0.0
    */
   FCI_FOR_CURRENT_DF,
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * [Normative definition -- Terminal Calypso Card API 3.0, Get Data Tag, row
    * `EF_LIST`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_GetDataTag)
    *
    * @since 3.0.0
    */
   EF_LIST,
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * [Normative definition -- Terminal Calypso Card API 3.0, Get Data Tag, row
    * `TRACEABILITY_INFORMATION`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_GetDataTag)
    *
    * @since 3.0.0
    */
   TRACEABILITY_INFORMATION,
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * [Normative definition -- Terminal Calypso Card API 3.0, Get Data Tag, row
    * `CARD_PUBLIC_KEY`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_GetDataTag)
    *
    * @since 3.0.0
    */
   CARD_PUBLIC_KEY,
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * [Normative definition -- Terminal Calypso Card API 3.0, Get Data Tag, row
    * `CARD_CERTIFICATE`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_GetDataTag)
    *
    * @since 3.0.0
    */
   CARD_CERTIFICATE,
   /**
-   * [Normative definition -- Terminal Calypso Card API 3.0,
+   * [Normative definition -- Terminal Calypso Card API 3.0, Get Data Tag, row
    * `CA_CERTIFICATE`](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_GetDataTag)
    *
    * @since 3.0.0
