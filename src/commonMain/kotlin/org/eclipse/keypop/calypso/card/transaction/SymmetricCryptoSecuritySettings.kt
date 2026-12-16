@@ -12,6 +12,7 @@
 package org.eclipse.keypop.calypso.card.transaction
 
 import org.eclipse.keypop.calypso.card.WriteAccessLevel
+import org.eclipse.keypop.reader.TerminalApiException
 
 /**
  * [Normative definition -- Terminal Calypso Card API 3.0, Symmetric Crypto Security
@@ -143,6 +144,5 @@ public interface SymmetricCryptoSecuritySettings :
    * @throws CryptoIOException
    * @since 3.0.0
    */
-  @Throws(CryptoException::class, CryptoIOException::class)
-  public fun initCryptoContextForNextTransaction()
+  @Throws(TerminalApiException::class) public fun initCryptoContextForNextTransaction()
 }

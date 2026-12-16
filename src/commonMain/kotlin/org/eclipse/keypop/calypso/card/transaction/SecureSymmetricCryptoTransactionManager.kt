@@ -12,6 +12,7 @@
 package org.eclipse.keypop.calypso.card.transaction
 
 import org.eclipse.keypop.calypso.card.WriteAccessLevel
+import org.eclipse.keypop.reader.TerminalApiException
 
 /**
  * [Normative definition -- Terminal Calypso Card API 3.0, Secure Symmetric Crypto Transaction
@@ -44,7 +45,7 @@ public interface SecureSymmetricCryptoTransactionManager<
    * @throws SessionBufferOverflowException
    * @since 3.0.0
    */
-  @Throws(SessionBufferOverflowException::class)
+  @Throws(TerminalApiException::class)
   public fun prepareSvReload(amount: Int, date: ByteArray, time: ByteArray, free: ByteArray): T
 
   /**
@@ -54,7 +55,7 @@ public interface SecureSymmetricCryptoTransactionManager<
    * @throws SessionBufferOverflowException
    * @since 3.0.0
    */
-  @Throws(SessionBufferOverflowException::class)
+  @Throws(TerminalApiException::class)
   public fun prepareSvDebit(amount: Int, date: ByteArray, time: ByteArray): T
 
   /**
@@ -64,7 +65,7 @@ public interface SecureSymmetricCryptoTransactionManager<
    * @throws SessionBufferOverflowException
    * @since 3.0.0
    */
-  @Throws(SessionBufferOverflowException::class)
+  @Throws(TerminalApiException::class)
   public fun prepareSvUndebit(amount: Int, date: ByteArray, time: ByteArray): T
 
   /**
@@ -74,7 +75,7 @@ public interface SecureSymmetricCryptoTransactionManager<
    * @throws SessionBufferOverflowException
    * @since 3.0.0
    */
-  @Throws(SessionBufferOverflowException::class) public fun prepareInvalidate(): T
+  @Throws(TerminalApiException::class) public fun prepareInvalidate(): T
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Prepare
@@ -83,7 +84,7 @@ public interface SecureSymmetricCryptoTransactionManager<
    * @throws SessionBufferOverflowException
    * @since 3.0.0
    */
-  @Throws(SessionBufferOverflowException::class) public fun prepareRehabilitate(): T
+  @Throws(TerminalApiException::class) public fun prepareRehabilitate(): T
 
   /**
    * [Normative definition -- Terminal Calypso Card API 3.0, Prepare Change

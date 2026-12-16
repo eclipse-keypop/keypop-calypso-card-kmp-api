@@ -14,6 +14,7 @@ package org.eclipse.keypop.calypso.card.transaction
 import org.eclipse.keypop.calypso.card.GetDataTag
 import org.eclipse.keypop.calypso.card.PutDataTag
 import org.eclipse.keypop.calypso.card.SelectFileControl
+import org.eclipse.keypop.reader.TerminalApiException
 import org.eclipse.keypop.reader.transaction.spi.IsoCardTransactionManager
 
 /**
@@ -70,7 +71,7 @@ public interface TransactionManager<T : TransactionManager<T>> : IsoCardTransact
    * @throws SessionBufferOverflowException
    * @since 3.0.0
    */
-  @Throws(SessionBufferOverflowException::class)
+  @Throws(TerminalApiException::class)
   public fun preparePutData(tag: PutDataTag, data: ByteArray): T
 
   /**
@@ -147,7 +148,7 @@ public interface TransactionManager<T : TransactionManager<T>> : IsoCardTransact
    * @throws SessionBufferOverflowException
    * @since 3.0.0
    */
-  @Throws(SessionBufferOverflowException::class)
+  @Throws(TerminalApiException::class)
   public fun prepareAppendRecord(sfi: Byte, recordData: ByteArray): T
 
   /**
@@ -157,7 +158,7 @@ public interface TransactionManager<T : TransactionManager<T>> : IsoCardTransact
    * @throws SessionBufferOverflowException
    * @since 3.0.0
    */
-  @Throws(SessionBufferOverflowException::class)
+  @Throws(TerminalApiException::class)
   public fun prepareUpdateRecord(sfi: Byte, recordNumber: Int, recordData: ByteArray): T
 
   /**
@@ -167,7 +168,7 @@ public interface TransactionManager<T : TransactionManager<T>> : IsoCardTransact
    * @throws SessionBufferOverflowException
    * @since 3.0.0
    */
-  @Throws(SessionBufferOverflowException::class)
+  @Throws(TerminalApiException::class)
   public fun prepareWriteRecord(sfi: Byte, recordNumber: Int, recordData: ByteArray): T
 
   /**
@@ -177,7 +178,7 @@ public interface TransactionManager<T : TransactionManager<T>> : IsoCardTransact
    * @throws SessionBufferOverflowException
    * @since 3.0.0
    */
-  @Throws(SessionBufferOverflowException::class)
+  @Throws(TerminalApiException::class)
   public fun prepareUpdateBinary(sfi: Byte, offset: Int, data: ByteArray): T
 
   /**
@@ -187,7 +188,7 @@ public interface TransactionManager<T : TransactionManager<T>> : IsoCardTransact
    * @throws SessionBufferOverflowException
    * @since 3.0.0
    */
-  @Throws(SessionBufferOverflowException::class)
+  @Throws(TerminalApiException::class)
   public fun prepareWriteBinary(sfi: Byte, offset: Int, data: ByteArray): T
 
   /**
@@ -197,7 +198,7 @@ public interface TransactionManager<T : TransactionManager<T>> : IsoCardTransact
    * @throws SessionBufferOverflowException
    * @since 3.0.0
    */
-  @Throws(SessionBufferOverflowException::class)
+  @Throws(TerminalApiException::class)
   public fun prepareIncreaseCounter(sfi: Byte, counterNumber: Int, incValue: Int): T
 
   /**
@@ -207,7 +208,7 @@ public interface TransactionManager<T : TransactionManager<T>> : IsoCardTransact
    * @throws SessionBufferOverflowException
    * @since 3.0.0
    */
-  @Throws(SessionBufferOverflowException::class)
+  @Throws(TerminalApiException::class)
   public fun prepareIncreaseCounters(sfi: Byte, incrementValues: Map<Int, Int>): T
 
   /**
@@ -217,7 +218,7 @@ public interface TransactionManager<T : TransactionManager<T>> : IsoCardTransact
    * @throws SessionBufferOverflowException
    * @since 3.0.0
    */
-  @Throws(SessionBufferOverflowException::class)
+  @Throws(TerminalApiException::class)
   public fun prepareDecreaseCounter(sfi: Byte, counterNumber: Int, decValue: Int): T
 
   /**
@@ -227,7 +228,7 @@ public interface TransactionManager<T : TransactionManager<T>> : IsoCardTransact
    * @throws SessionBufferOverflowException
    * @since 3.0.0
    */
-  @Throws(SessionBufferOverflowException::class)
+  @Throws(TerminalApiException::class)
   public fun prepareDecreaseCounters(sfi: Byte, decrementValues: Map<Int, Int>): T
 
   /**
@@ -237,7 +238,7 @@ public interface TransactionManager<T : TransactionManager<T>> : IsoCardTransact
    * @throws SessionBufferOverflowException
    * @since 3.0.0
    */
-  @Throws(SessionBufferOverflowException::class)
+  @Throws(TerminalApiException::class)
   public fun prepareSetCounter(sfi: Byte, counterNumber: Int, newValue: Int): T
 
   /**

@@ -15,6 +15,7 @@ import org.eclipse.keypop.calypso.card.transaction.spi.CaCertificate
 import org.eclipse.keypop.calypso.card.transaction.spi.CaCertificateParser
 import org.eclipse.keypop.calypso.card.transaction.spi.CardCertificateParser
 import org.eclipse.keypop.calypso.card.transaction.spi.PcaCertificate
+import org.eclipse.keypop.reader.TerminalApiException
 
 /**
  * [Normative definition -- Terminal Calypso Card API 3.0, Asymmetric Crypto Security
@@ -31,7 +32,7 @@ public interface AsymmetricCryptoSecuritySettings :
    * @throws InvalidCertificateException
    * @since 3.0.0
    */
-  @Throws(InvalidCertificateException::class)
+  @Throws(TerminalApiException::class)
   public fun addPcaCertificate(pcaCertificate: PcaCertificate): AsymmetricCryptoSecuritySettings
 
   /**
@@ -41,7 +42,7 @@ public interface AsymmetricCryptoSecuritySettings :
    * @throws InvalidCertificateException
    * @since 3.0.0
    */
-  @Throws(InvalidCertificateException::class)
+  @Throws(TerminalApiException::class)
   public fun addCaCertificate(caCertificate: CaCertificate): AsymmetricCryptoSecuritySettings
 
   /**

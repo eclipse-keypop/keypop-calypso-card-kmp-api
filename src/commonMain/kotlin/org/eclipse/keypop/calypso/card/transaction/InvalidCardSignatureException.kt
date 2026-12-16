@@ -12,6 +12,7 @@
 package org.eclipse.keypop.calypso.card.transaction
 
 import kotlin.jvm.JvmOverloads
+import org.eclipse.keypop.reader.TerminalApiException
 
 /**
  * [Normative definition -- Terminal Calypso Card API 3.0, Invalid Card
@@ -21,4 +22,4 @@ import kotlin.jvm.JvmOverloads
  */
 public open class InvalidCardSignatureException
 @JvmOverloads
-constructor(message: String, cause: Throwable? = null) : RuntimeException(message, cause)
+constructor(message: String, cause: Throwable? = null) : TerminalApiException(message, cause)
