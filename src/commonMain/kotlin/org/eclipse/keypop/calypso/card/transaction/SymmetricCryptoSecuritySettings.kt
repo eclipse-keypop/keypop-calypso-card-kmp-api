@@ -141,7 +141,7 @@ public interface SymmetricCryptoSecuritySettings :
    * Transaction](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#op_SymmetricCryptoSecuritySettings_initCryptoContextForNextTransaction)
    *
    * @throws CryptoException
-   * @throws CryptoIOException
+   * @throws CryptoCommunicationException
    * @since 3.0.0
    */
   @Throws(TerminalApiException::class) public fun initCryptoContextForNextTransaction()

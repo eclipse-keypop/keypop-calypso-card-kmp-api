@@ -16,10 +16,10 @@ import org.eclipse.keypop.reader.TerminalApiException
 
 /**
  * [Normative definition -- Terminal Calypso Card API 3.0, Crypto
- * IO](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_CryptoIO)
+ * Communication](https://docs.terminal-api.calypsonet.org/calypso-card/latest-3.0/#type_CryptoCommunication)
  *
  * @since 3.0.0
  */
-public open class CryptoIOException
+public open class CryptoCommunicationException
 @JvmOverloads
 constructor(message: String, cause: Throwable? = null) : TerminalApiException(message, cause)
